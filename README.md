@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nerswndewryofficial&label=Profile%20views&color=0e75b6&style=flat" alt="nerswndewryofficial" /> </p>
 
-- 📫 How to reach me :  <p>[**https://nerswndewry.vercel.app**](http://conerswn.vercel.app/)<p/>
+- 📫 How to reach me :  <p>[**http://conerswn.vercel.app**](http://conerswn.vercel.app/)<p/>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
